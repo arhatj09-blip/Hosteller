@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Explore Hostels — Hosteller</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Hosteller</a>
+      <nav class="main-nav">
+        <a href="index.html#rooms">Rooms</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" style="height: 300px;">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 style="font-size: 2.8rem;">Explore Our Hostels</h1>
+        <p class="lead">Find the perfect stay that fits your comfort and budget</p>
+      </div>
+      <img class="hero-image" src="aboutus.jpg" alt="Explore Hostel">
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="filter-bar container">
+      <div class="filter-row">
+        <input id="searchText" type="text" placeholder="Search by name or address..." />
+
+        <select id="typeFilter">
+          <option value="">All types</option>
+          <option value="boys">Boys Hostel</option>
+          <option value="girls">Girls Hostel</option>
+          <option value="co">Co-Living</option>
+        </select>
+
+        <select id="genderFilter">
+          <option value="">All genders</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="co">Co-Living</option>
+        </select>
+
+        <input id="minPrice" type="number" placeholder="Min ₹" min="0" />
+        <input id="maxPrice" type="number" placeholder="Max ₹" min="0" />
+
+        <button id="resetFilters" class="btn">Reset</button>
+      </div>
+    </section>
+
+    <!-- HOSTEL GRID -->
+    <section id="hostels" class="hostels container">
+      <h2 class="section-title">Choose Your Hostel</h2>
+      <p class="section-sub">Find the best stay options near your location</p>
+
+      <div class="hostel-grid three-column">
+
+        <!-- CARD 1 -->
+        <div class="hostel-card" data-price="7500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.17.15.jpeg">
+          <div class="hostel-info">
+            <h3>Sthala Bharti</h3>
+            <p class="price">₹7,500 /-</p>
+            <p class="address">Ganesh Vandan Apartment Road,<br>Shiv Colony, Suvarnayug Nagar,<br>Dhankawadi, Pune - 411043</p>
+          </div>
+          <div class="view-btn-container"><a href="hostel-template.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="hostel-card" data-price="11000" data-type="co" data-gender="co">
+          <img src="WhatsApp Image 2025-10-29 at 21.39.42.jpeg">
+          <div class="hostel-info">
+            <h3>CASA-Living</h3>
+            <p class="price">₹11,000 /-</p>
+            <p class="address">Kalubai Nagar,<br>Chandra Bhaga Nagar,<br>Dhankawadi, Pune - 411043</p>
+          </div>
+          <div class="view-btn-container"><a href="hostel-template copy.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="hostel-card" data-price="8000" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.24.54.jpeg">
+          <div class="hostel-info"><h3>My Hostel Room</h3><p class="price">₹8,000 /-</p><p class="address">R Cube, Tanaji Nagar,<br>Mohan Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 2.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="hostel-card" data-price="6000" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.27.17.jpeg">
+          <div class="hostel-info"><h3>Nivara Hostel</h3><p class="price">₹6,000 /-</p><p class="address">Bharti Back Gate,<br>Shriram Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 3.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="hostel-card" data-price="7500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.26.21.jpeg">
+          <div class="hostel-info"><h3>Union Living</h3><p class="price">₹7,500 /-</p><p class="address">Anisa Building Near Ashok Agam,<br>Datta Nagar Road,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 4.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 6 -->
+        <div class="hostel-card" data-price="6500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.48.31.jpeg">
+          <div class="hostel-info"><h3>Backpacker Hostel</h3><p class="price">₹6,500 /-</p><p class="address">Sai Nagar, Ln1, Tiranga chowk,<br>Backmarket, Bharti Vidyapeeth,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 5.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 7 -->
+        <div class="hostel-card" data-price="4000" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.23.30.jpeg">
+          <div class="hostel-info"><h3>Ramkrushna Boys Hostel</h3><p class="price">₹4,000 /-</p><p class="address">Chandrabhaga Nagar Rd,<br>Behind Bharti Vidyapeeth,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 6.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 8 -->
+        <div class="hostel-card" data-price="4500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.33.15.jpeg">
+          <div class="hostel-info"><h3>Gurukul Boys Hostel</h3><p class="price">₹4,500 /-</p><p class="address">Near Trimurti chowk,<br>SR no.33, Bharti Vidyapeeth,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 7.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 9 -->
+        <div class="hostel-card" data-price="4500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.45.12.jpeg">
+          <div class="hostel-info"><h3>Shivanand Hostel</h3><p class="price">₹4,500 /-</p><p class="address">Mohan Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 8.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 10 -->
+        <div class="hostel-card" data-price="4800" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-30 at 00.07.17.jpeg">
+          <div class="hostel-info"><h3>Tulip Homes</h3><p class="price">₹4,800 /-</p><p class="address">Chandrabhag Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 9.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 11 -->
+        <div class="hostel-card" data-price="6500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.47.51.jpeg">
+          <div class="hostel-info"><h3>Stanza Living - GIZA</h3><p class="price">₹6,500 /-</p><p class="address">Building no.3 Srikrupa,<br>Shri Ram Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 10.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 12 -->
+        <div class="hostel-card" data-price="8000" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.38.10.jpeg">
+          <div class="hostel-info"><h3>IRA Boys Hostel</h3><p class="price">₹8,000 /-</p><p class="address">Shivshankar Chowk,<br>Mohan Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 11.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 13 -->
+        <div class="hostel-card" data-price="4500" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.34.53.jpeg">
+          <div class="hostel-info"><h3>Venkateshvara Hostel</h3><p class="price">₹4,500 /-</p><p class="address">37/12,<br>Mohan Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 12.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 14 -->
+        <div class="hostel-card" data-price="6000" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.50.11.jpeg">
+          <div class="hostel-info"><h3>Stanza Living - Kenitra</h3><p class="price">₹6,000 /-</p><p class="address">Building no.3 Srikrupa,<br>Shri Ram Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 13.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 15 -->
+        <div class="hostel-card" data-price="85000" data-type="co" data-gender="co">
+          <img src="WhatsApp Image 2025-10-30 at 00.21.04.jpeg">
+          <div class="hostel-info"><h3>Meher Living</h3><p class="price">₹85,000/year</p><p class="address">LN 5 Opp. Rajmudra Soc,<br>Gulab Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 14.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 16 -->
+        <div class="hostel-card" data-price="12000" data-type="boys" data-gender="male">
+          <img src="WhatsApp Image 2025-10-29 at 21.29.28.jpeg">
+          <div class="hostel-info"><h3>Stanza Living - Cairo</h3><p class="price">₹12,000 /-</p><p class="address">Bharti Backgate,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 15.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 17 -->
+        <div class="hostel-card" data-price="10000" data-type="co" data-gender="co">
+          <img src="IMG_7932.JPG">
+          <div class="hostel-info"><h3>Torrent Co Living</hakesh3><p class="price">₹10,000 /-</p><p class="address">FV64+4V4, Chaitanya Nagar,<br>Kala Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 16.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 18 -->
+        <div class="hostel-card" data-price="9000" data-type="girls" data-gender="female">
+          <img src="WhatsApp Image 2025-10-30 at 00.35.41.jpeg">
+          <div class="hostel-info"><h3>Queen's Residentia</h3><p class="price">₹9,000 /-</p><p class="address">Education Complex,<br>Ambegaon Pathar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 17.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 19 -->
+        <div class="hostel-card" data-price="7500" data-type="girls" data-gender="female">
+          <img src="WhatsApp Image 2025-10-30 at 00.35.54.jpeg">
+          <div class="hostel-info"><h3>ZOLO - DIVA Girls Hostel</h3><p class="price">₹7,500 /-</p><p class="address">Raghav,28/2/32,Sambhaji Rd,<br>Chaith Nagar,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 18.html" class="btn view-btn">View</a></div>
+        </div>
+
+        <!-- CARD 20 -->
+        <div class="hostel-card" data-price="9000" data-type="girls" data-gender="female">
+          <img src="WhatsApp Image 2025-10-30 at 00.41.38.jpeg">
+          <div class="hostel-info"><h3>Friends Girls Hostel</h3><p class="price">₹9,000 /-</p><p class="address">Above Subway,<br>Dhankawadi, Pune - 411043</p></div>
+          <div class="view-btn-container"><a href="hostel-template copy 19.html" class="btn view-btn">View</a></div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container copyright">
+      © 2025 Hosteller. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
